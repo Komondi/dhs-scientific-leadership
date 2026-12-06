@@ -4,6 +4,10 @@ Code, reference data and outputs for:
 
 > Omondi E, Kariuki SM, Ouedraogo S, Odhiambo R, Najjemba L, Osuka D, Wekesa E, Kitsao-Wekulo P, Iddi S, Kiragga A, Kyobutungi C. Mapping inequality in scientific leadership: a temporal analysis of Demographic and Health Survey-based research. *Health Policy Open* (under review).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24907041.svg)](https://doi.org/10.5281/zenodo.24907041)
+
+To cite this code and its outputs, use the archived release: https://doi.org/10.5281/zenodo.24907041
+
 The study analyses 10,620 peer-reviewed papers published from 1984 to 2024 that used data from the Demographic and Health Surveys (DHS) Program. It asks whose data are used, who leads the analysis and whether leadership affects what is studied.
 
 ## Contents
