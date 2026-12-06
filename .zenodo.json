@@ -1,0 +1,23 @@
+{
+  "title": "Code, data and outputs for: Mapping inequality in scientific leadership: a temporal analysis of Demographic and Health Survey-based research",
+  "upload_type": "software",
+  "description": "R and Python code, DHS country reference data and aggregated outputs (tables, figures, country-year panels and every number quoted in the paper) for a bibliometric study of 10,620 DHS-based papers published from 1984 to 2024. The licensed bibliographic records are not included; they are available from the authors on request.",
+  "creators": [
+    {"name": "Omondi, Evans", "affiliation": "African Population and Health Research Center", "orcid": "0000-0002-1779-1043"},
+    {"name": "Kariuki, Symon M."},
+    {"name": "Ouedraogo, Soumaila"},
+    {"name": "Odhiambo, Rachel"},
+    {"name": "Najjemba, Letisha"},
+    {"name": "Osuka, Daniel"},
+    {"name": "Wekesa, Eliud"},
+    {"name": "Kitsao-Wekulo, Patricia"},
+    {"name": "Iddi, Samuel"},
+    {"name": "Kiragga, Agnes"},
+    {"name": "Kyobutungi, Catherine"}
+  ],
+  "keywords": ["Demographic and Health Surveys", "bibliometrics", "research leadership", "global health equity", "authorship"],
+  "related_identifiers": [
+    {"identifier": "10.1080/16549716.2026.2680363", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.1186/s12961-026-01487-0", "relation": "references", "scheme": "doi"}
+  ]
+}
