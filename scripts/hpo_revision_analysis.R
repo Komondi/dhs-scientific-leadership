@@ -656,6 +656,20 @@ pred_b1 <- nd |> mutate(p = colMeans(pp), lo = apply(pp, 2, quantile, 0.025), hi
 tab_out(pred_b1, "S10_predicted_local_leadership_B1")
 saveRDS(list(b1 = b1, b2 = b2, b3 = b3, b3f = b3f, b4 = b4), file.path(CONFIG$out_dir, "bayes_models.rds"))
 
+# Sensitivity: alternative academic-language classification (Rwanda as French,
+# Egypt and Jordan as English), refitting models B4 and B3F
+lead_alt <- lead_cy |>
+  mutate(language = case_when(iso %in% c("EGY", "JOR") ~ "English", iso == "RWA" ~ "French",
+                              TRUE ~ as.character(language)),
+         language = factor(language, levels = levels(factor(lead_cy$language))),
+         francophone = language == "French")
+b4_alt <- stan_fit(as.formula(paste("cbind(local, n - local) ~ income + language + log_cum_surveys", f_rand)),
+                   filter(lead_alt, income != "H") |> droplevels())
+b3f_alt <- stan_fit(as.formula(paste("cbind(local, n - local) ~ region6 + francophone", f_rand)),
+                    filter(lead_alt, continent == "Africa") |> droplevels())
+tab_out(bind_rows(tidy_stan(b4_alt, "B4 alternative language classification"),
+                  tidy_stan(b3f_alt, "B3F alternative language classification")), "S19_language_sensitivity")
+
 ###############################################################################
 # H6. Distance to lead
 ###############################################################################
