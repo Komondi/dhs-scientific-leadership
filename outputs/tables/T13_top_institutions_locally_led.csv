@@ -1,0 +1,31 @@
+data_iso,inst,n,name,country_local_papers
+BGD,University Of Dhaka,56,Bangladesh,422
+BGD,Khulna University,51,Bangladesh,422
+BGD,University Of Rajshahi,51,Bangladesh,422
+ETH,University Of Gondar,211,Ethiopia,921
+ETH,Bahir Dar University,59,Ethiopia,921
+ETH,Addis Ababa University,49,Ethiopia,921
+GHA,University Of Cape Coast,73,Ghana,226
+GHA,University Of Ghana,66,Ghana,226
+GHA,University For Development Studies,13,Ghana,226
+IDN,Universitas Airlangga,42,Indonesia,219
+IDN,Universitas Indonesia,22,Indonesia,219
+IDN,National Research And Innovation Agency,11,Indonesia,219
+NGA,University Of Ibadan,57,Nigeria,327
+NGA,Obafemi Awolowo University,56,Nigeria,327
+NGA,University Of Nigeria,14,Nigeria,327
+NPL,Tribhuvan University,13,Nepal,91
+NPL,New Era,4,Nepal,91
+NPL,Curtin University,3,Nepal,91
+PAK,University Of The Punjab,14,Pakistan,161
+PAK,Lahore College For Women University,8,Pakistan,161
+PAK,Dow University Of Health Sciences,7,Pakistan,161
+TUR,Hacettepe University,27,Türkiye,78
+TUR,Hacettepe University Institute Of Population Studies,6,Türkiye,78
+TUR,Hacettepe Üniversitesi Nüfus Etütleri Enstitüsü,4,Türkiye,78
+UGA,Makerere University,45,Uganda,77
+UGA,Makerere University School Of Public Health,5,Uganda,77
+UGA,Kyambogo University,3,Uganda,77
+ZAF,University Of Cape Town,10,South Africa,76
+ZAF,University Of The Witwatersrand,9,South Africa,76
+ZAF,University Of Pretoria,8,South Africa,76

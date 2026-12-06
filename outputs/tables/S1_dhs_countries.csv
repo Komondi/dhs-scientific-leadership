@@ -1,0 +1,88 @@
+iso,first_survey,n_surveys,name,continent,subregion,region6,income,language
+AFG,2015,1,Afghanistan,Asia,Southern Asia,Outside Africa,L,Other
+AGO,2006,4,Angola,Africa,Middle Africa,Middle Africa,LM,Portuguese
+ALB,2008,2,Albania,Europe,Southern Europe,Outside Africa,UM,Other
+ARM,2000,4,Armenia,Asia,Western Asia,Outside Africa,UM,Other
+AZE,2006,1,Azerbaijan,Asia,Western Asia,Outside Africa,UM,Other
+BDI,1987,4,Burundi,Africa,Eastern Africa,Eastern Africa,L,French
+BEN,1996,5,Benin,Africa,Western Africa,Western Africa,LM,French
+BFA,1993,7,Burkina Faso,Africa,Western Africa,Western Africa,L,French
+BGD,1994,9,Bangladesh,Asia,Southern Asia,Outside Africa,LM,English
+BOL,1989,5,Bolivia,Americas,South America,Outside Africa,LM,Spanish
+BRA,1986,2,Brazil,Americas,South America,Outside Africa,UM,Portuguese
+BWA,1988,1,Botswana,Africa,Southern Africa,Southern Africa,UM,English
+CAF,1994,1,Central African Republic,Africa,Middle Africa,Middle Africa,L,French
+CIV,1994,5,Côte d'Ivoire,Africa,Western Africa,Western Africa,LM,French
+CMR,1991,6,Cameroon,Africa,Middle Africa,Middle Africa,LM,French
+COD,2007,3,DR Congo,Africa,Middle Africa,Middle Africa,L,French
+COG,2005,3,Congo Republic,Africa,Middle Africa,Middle Africa,LM,French
+COL,1986,7,Colombia,Americas,South America,Outside Africa,UM,Spanish
+COM,1996,2,Comoros,Africa,Eastern Africa,Eastern Africa,LM,French
+DOM,1986,7,Dominican Republic,Americas,Caribbean,Outside Africa,UM,Spanish
+ECU,1987,1,Ecuador,Americas,South America,Outside Africa,UM,Spanish
+EGY,1988,8,Egypt,Africa,Northern Africa,Northern Africa,LM,Other
+ERI,1995,2,Eritrea,Africa,Eastern Africa,Eastern Africa,L,English
+ETH,2000,6,Ethiopia,Africa,Eastern Africa,Eastern Africa,L,English
+GAB,2000,3,Gabon,Africa,Middle Africa,Middle Africa,UM,French
+GHA,1988,9,Ghana,Africa,Western Africa,Western Africa,LM,English
+GIN,1999,6,Guinea,Africa,Western Africa,Western Africa,L,French
+GMB,2013,2,Gambia,Africa,Western Africa,Western Africa,L,English
+GTM,1987,4,Guatemala,Americas,Central America,Outside Africa,UM,Spanish
+GUY,2005,2,Guyana,Americas,South America,Outside Africa,UM,English
+HND,2005,2,Honduras,Americas,Central America,Outside Africa,LM,Spanish
+HTI,1994,5,Haiti,Americas,Caribbean,Outside Africa,LM,French
+IDN,1987,8,Indonesia,Asia,South-eastern Asia,Outside Africa,LM,Other
+IND,1993,5,India,Asia,Southern Asia,Outside Africa,LM,English
+JOR,1990,8,Jordan,Asia,Western Asia,Outside Africa,UM,Other
+KAZ,1995,2,Kazakhstan,Asia,Central Asia,Outside Africa,UM,Other
+KEN,1989,10,Kenya,Africa,Eastern Africa,Eastern Africa,LM,English
+KGZ,1997,2,Kyrgyzstan,Asia,Central Asia,Outside Africa,LM,Other
+KHM,2000,5,Cambodia,Asia,South-eastern Asia,Outside Africa,LM,Other
+LBR,1986,8,Liberia,Africa,Western Africa,Western Africa,L,English
+LKA,1987,1,Sri Lanka,Asia,Southern Asia,Outside Africa,LM,English
+LSO,2004,4,Lesotho,Africa,Southern Africa,Southern Africa,LM,English
+MAR,1987,3,Morocco,Africa,Northern Africa,Northern Africa,LM,French
+MDA,2005,1,Moldova,Europe,Eastern Europe,Outside Africa,UM,Other
+MDG,1992,8,Madagascar,Africa,Eastern Africa,Eastern Africa,L,French
+MDV,2009,2,Maldives,Asia,Southern Asia,Outside Africa,UM,English
+MEX,1987,1,Mexico,Americas,Central America,Outside Africa,UM,Spanish
+MLI,1987,9,Mali,Africa,Western Africa,Western Africa,L,French
+MMR,2016,1,Myanmar,Asia,South-eastern Asia,Outside Africa,LM,Other
+MOZ,1997,7,Mozambique,Africa,Eastern Africa,Eastern Africa,L,Portuguese
+MRT,2000,2,Mauritania,Africa,Western Africa,Western Africa,LM,French
+MWI,1992,9,Malawi,Africa,Eastern Africa,Eastern Africa,L,English
+NAM,1992,4,Namibia,Africa,Southern Africa,Southern Africa,UM,English
+NER,1992,5,Niger,Africa,Western Africa,Western Africa,L,French
+NGA,1990,10,Nigeria,Africa,Western Africa,Western Africa,LM,English
+NIC,1998,2,Nicaragua,Americas,Central America,Outside Africa,LM,Spanish
+NPL,1996,6,Nepal,Asia,Southern Asia,Outside Africa,LM,English
+PAK,1991,4,Pakistan,Asia,Southern Asia,Outside Africa,LM,English
+PER,1986,10,Peru,Americas,South America,Outside Africa,UM,Spanish
+PHL,1993,7,Philippines,Asia,South-eastern Asia,Outside Africa,LM,English
+PNG,2017,1,Papua New Guinea,Oceania,Melanesia,Outside Africa,LM,English
+PRY,1990,1,Paraguay,Americas,South America,Outside Africa,UM,Spanish
+RWA,1992,11,Rwanda,Africa,Eastern Africa,Eastern Africa,L,English
+SDN,1990,1,Sudan,Africa,Northern Africa,Northern Africa,L,Other
+SEN,1986,16,Senegal,Africa,Western Africa,Western Africa,LM,French
+SLE,2008,4,Sierra Leone,Africa,Western Africa,Western Africa,L,English
+SLV,1985,1,El Salvador,Americas,Central America,Outside Africa,LM,Spanish
+STP,2008,1,Sao Tome and Principe,Africa,Middle Africa,Middle Africa,LM,Portuguese
+SWZ,2006,1,Eswatini,Africa,Southern Africa,Southern Africa,LM,English
+TCD,1997,3,Chad,Africa,Middle Africa,Middle Africa,L,French
+TGO,1988,4,Togo,Africa,Western Africa,Western Africa,L,French
+THA,1987,1,Thailand,Asia,South-eastern Asia,Outside Africa,UM,Other
+TJK,2012,3,Tajikistan,Asia,Central Asia,Outside Africa,LM,Other
+TKM,2000,1,Turkmenistan,Asia,Central Asia,Outside Africa,UM,Other
+TLS,2009,2,Timor-Leste,Asia,South-eastern Asia,Outside Africa,LM,Portuguese
+TTO,1987,1,Trinidad and Tobago,Americas,Caribbean,Outside Africa,H,English
+TUN,1988,1,Tunisia,Africa,Northern Africa,Northern Africa,LM,French
+TUR,1993,5,Türkiye,Asia,Western Asia,Outside Africa,UM,Other
+TZA,1992,11,Tanzania,Africa,Eastern Africa,Eastern Africa,LM,English
+UGA,1988,12,Uganda,Africa,Eastern Africa,Eastern Africa,L,English
+UKR,2007,1,Ukraine,Europe,Eastern Europe,Outside Africa,LM,Other
+UZB,1996,1,Uzbekistan,Asia,Central Asia,Outside Africa,LM,Other
+VNM,1997,3,Vietnam,Asia,South-eastern Asia,Outside Africa,LM,Other
+YEM,1991,3,Yemen,Asia,Western Asia,Outside Africa,L,Other
+ZAF,1998,2,South Africa,Africa,Southern Africa,Southern Africa,UM,English
+ZMB,1992,7,Zambia,Africa,Eastern Africa,Eastern Africa,L,English
+ZWE,1988,6,Zimbabwe,Africa,Eastern Africa,Eastern Africa,LM,English

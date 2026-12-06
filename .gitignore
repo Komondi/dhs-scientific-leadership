@@ -1,0 +1,14 @@
+# Licensed bibliographic data (available on request)
+raw_exports/
+prisma_rebuild_outputs/DHS_Final_Data_rebuild.csv
+prisma_rebuild_outputs/wos_files_read.csv
+prisma_rebuild_outputs/input_notes.txt
+
+# Model and cache files written by the analysis
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+.Renviron
+__pycache__/
+.DS_Store

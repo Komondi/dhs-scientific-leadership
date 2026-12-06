@@ -1,0 +1,127 @@
+fa_iso,2015-2024,2005-2014,1995-2004,1984-1994,total,name,income,continent
+USA,1320,565,196,50,2131,United States,H,Americas
+ETH,1237,36,3,0,1276,Ethiopia,L,Africa
+GBR,385,131,36,4,556,United Kingdom,H,Europe
+BGD,446,65,4,0,515,Bangladesh,LM,Asia
+AUS,394,58,10,0,462,Australia,H,Oceania
+NGA,374,58,4,0,436,Nigeria,LM,Africa
+GHA,380,36,8,0,424,Ghana,LM,Africa
+ZAF,303,90,14,1,408,South Africa,UM,Africa
+CAN,234,74,8,0,316,Canada,H,Americas
+IDN,235,2,0,0,237,Indonesia,LM,Asia
+PAK,171,20,5,0,196,Pakistan,LM,Asia
+IND,134,20,2,0,156,India,LM,Asia
+CHN,137,0,1,0,138,China,UM,Asia
+KEN,82,38,7,0,127,Kenya,LM,Africa
+DEU,77,22,1,0,100,Germany,H,Europe
+UGA,81,18,0,0,99,Uganda,L,Africa
+NPL,80,17,0,1,98,Nepal,LM,Asia
+SWE,55,39,3,1,98,Sweden,H,Europe
+BRA,68,25,4,0,97,Brazil,UM,Americas
+TUR,62,23,8,1,94,Türkiye,UM,Asia
+CHE,63,21,8,0,92,Switzerland,H,Europe
+FRA,50,26,5,0,81,France,H,Europe
+BEL,58,18,4,0,80,Belgium,H,Europe
+JPN,61,19,0,0,80,Japan,H,Asia
+PER,69,3,1,0,73,Peru,UM,Americas
+TZA,64,6,2,1,73,Tanzania,LM,Africa
+NLD,46,20,6,0,72,Netherlands,H,Europe
+RWA,59,4,0,0,63,Rwanda,L,Africa
+NOR,33,21,2,0,56,Norway,H,Europe
+IRN,47,8,0,0,55,Iran,LM,Asia
+MWI,45,7,2,0,54,Malawi,L,Africa
+KOR,51,1,0,0,52,South Korea,H,Asia
+TWN,38,6,0,0,44,Taiwan,H,Asia
+COL,29,12,2,0,43,Colombia,UM,Americas
+THA,31,6,1,3,41,Thailand,UM,Asia
+ZMB,38,3,0,0,41,Zambia,L,Africa
+EGY,29,7,3,0,39,Egypt,LM,Africa
+CMR,31,7,0,0,38,Cameroon,LM,Africa
+MYS,28,9,0,0,37,Malaysia,UM,Asia
+ITA,27,9,0,0,36,Italy,H,Europe
+PHL,20,4,2,0,26,Philippines,LM,Asia
+ZWE,15,4,3,1,23,Zimbabwe,LM,Africa
+FIN,14,6,0,0,20,Finland,H,Europe
+BFA,18,1,0,0,19,Burkina Faso,L,Africa
+ESP,14,4,1,0,19,Spain,H,Europe
+MMR,19,0,0,0,19,Myanmar,LM,Asia
+SDN,18,0,0,1,19,Sudan,L,Africa
+BEN,18,0,0,0,18,Benin,LM,Africa
+LKA,8,9,0,0,17,Sri Lanka,LM,Asia
+SAU,15,2,0,0,17,Saudi Arabia,H,Asia
+SEN,15,2,0,0,17,Senegal,LM,Africa
+HKG,14,0,1,0,15,Hong Kong,H,Asia
+DNK,11,2,1,0,14,Denmark,H,Europe
+GIN,13,1,0,0,14,Guinea,L,Africa
+SLE,14,0,0,0,14,Sierra Leone,L,Africa
+BWA,9,3,1,0,13,Botswana,UM,Africa
+AUT,9,2,0,0,11,Austria,H,Europe
+GMB,11,0,0,0,11,Gambia,L,Africa
+KHM,11,0,0,0,11,Cambodia,LM,Asia
+ARE,6,4,0,0,10,United Arab Emirates,H,Asia
+HTI,8,2,0,0,10,Haiti,LM,Americas
+MEX,2,5,2,1,10,Mexico,UM,Americas
+NZL,6,0,4,0,10,New Zealand,H,Oceania
+PRT,6,3,0,0,9,Portugal,H,Europe
+RUS,9,0,0,0,9,Russia,UM,Europe
+SGP,7,2,0,0,9,Singapore,H,Asia
+CIV,7,1,0,0,8,Côte d'Ivoire,LM,Africa
+MOZ,6,2,0,0,8,Mozambique,L,Africa
+NAM,5,3,0,0,8,Namibia,UM,Africa
+AFG,7,0,0,0,7,Afghanistan,L,Asia
+CHL,7,0,0,0,7,Chile,H,Americas
+COD,7,0,0,0,7,DR Congo,L,Africa
+ISR,4,3,0,0,7,Israel,H,Asia
+QAT,4,3,0,0,7,Qatar,H,Asia
+BDI,6,0,0,0,6,Burundi,L,Africa
+PNG,5,1,0,0,6,Papua New Guinea,LM,Oceania
+SOM,6,0,0,0,6,Somalia,L,Africa
+SWZ,5,1,0,0,6,Eswatini,LM,Africa
+LBN,3,1,1,0,5,Lebanon,LM,Asia
+OMN,4,1,0,0,5,Oman,H,Asia
+TGO,4,1,0,0,5,Togo,L,Africa
+VNM,3,0,1,1,5,Vietnam,LM,Asia
+BOL,2,1,1,0,4,Bolivia,LM,Americas
+IRL,3,1,0,0,4,Ireland,H,Europe
+MAR,4,0,0,0,4,Morocco,LM,Africa
+MLI,2,2,0,0,4,Mali,L,Africa
+URY,3,1,0,0,4,Uruguay,H,Americas
+ALB,2,1,0,0,3,Albania,UM,Europe
+ARG,2,1,0,0,3,Argentina,UM,Americas
+CRI,0,1,2,0,3,Costa Rica,UM,Americas
+KAZ,2,0,1,0,3,Kazakhstan,UM,Asia
+LUX,1,2,0,0,3,Luxembourg,H,Europe
+PSE,0,3,0,0,3,Palestine,LM,Asia
+SSD,2,1,0,0,3,South Sudan,L,Africa
+TTO,2,1,0,0,3,Trinidad and Tobago,H,Americas
+COG,1,1,0,0,2,Congo Republic,LM,Africa
+ERI,1,0,1,0,2,Eritrea,L,Africa
+GTM,2,0,0,0,2,Guatemala,UM,Americas
+JOR,2,0,0,0,2,Jordan,UM,Asia
+KGZ,2,0,0,0,2,Kyrgyzstan,LM,Asia
+SLB,2,0,0,0,2,Solomon Islands,LM,Oceania
+AGO,1,0,0,0,1,Angola,LM,Africa
+ARM,0,1,0,0,1,Armenia,UM,Asia
+AZE,1,0,0,0,1,Azerbaijan,UM,Asia
+BGR,1,0,0,0,1,Bulgaria,UM,Europe
+BHR,1,0,0,0,1,Bahrain,H,Asia
+CPV,1,0,0,0,1,Cabo Verde,LM,Africa
+CUB,0,0,1,0,1,Cuba,UM,Americas
+CYP,0,1,0,0,1,Cyprus,H,Asia
+CZE,1,0,0,0,1,Czechia,H,Europe
+ECU,1,0,0,0,1,Ecuador,UM,Americas
+GEO,1,0,0,0,1,Georgia,UM,Asia
+HND,1,0,0,0,1,Honduras,LM,Americas
+HUN,1,0,0,0,1,Hungary,H,Europe
+LSO,1,0,0,0,1,Lesotho,LM,Africa
+MDG,1,0,0,0,1,Madagascar,L,Africa
+MDV,1,0,0,0,1,Maldives,UM,Asia
+MUS,1,0,0,0,1,Mauritius,UM,Africa
+NCL,1,0,0,0,1,New Caledonia,H,Oceania
+NER,1,0,0,0,1,Niger,L,Africa
+SLV,0,0,1,0,1,El Salvador,LM,Americas
+SRB,1,0,0,0,1,Serbia,UM,Europe
+TCD,1,0,0,0,1,Chad,L,Africa
+TJK,1,0,0,0,1,Tajikistan,LM,Asia
+TUN,1,0,0,0,1,Tunisia,LM,Africa
+UZB,1,0,0,0,1,Uzbekistan,LM,Asia

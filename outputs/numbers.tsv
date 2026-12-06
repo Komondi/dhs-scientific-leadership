@@ -1,0 +1,67 @@
+n_all	11,325
+n_main	10,620
+n_2025	705
+pct_english	94.1
+n_non_english	128
+n_lang_missing	501
+n_dhs_countries	87
+n_dhs_surveys	377
+n_dhs_africa	44
+n_with_data_country	8,831
+pct_with_data_country	83.2
+n_single	7,490
+n_multi	1,341
+pct_multi	15.2
+n_attr	12,952
+n_dhs_used	87
+dhs_unused	
+fa_top5_1984-1994	United States, United Kingdom, Thailand, Mexico, Nepal
+fa_top5_1995-2004	United States, United Kingdom, South Africa, Australia, Canada
+fa_top5_2005-2014	United States, United Kingdom, South Africa, Canada, Bangladesh
+fa_top5_2015-2024	United States, Ethiopia, Bangladesh, Australia, United Kingdom
+fa_lmic_1984-1994	16.7
+fa_lmic_1995-2004	23.5
+fa_lmic_2005-2014	34.9
+fa_lmic_2015-2024	60.2
+fa_lmic_all	54.2
+n_fa_known	9,682
+pct_fa_known	91.2
+lmic_overtake_year	2,020
+n_dhs_no_paper	0
+n_attr_before_survey	57
+prod_n_cy	2,557
+prod_n_ctry	87
+prod_pct_zero	36.4
+prod_balanced_cy	3,567
+prod_n_cy_africa	1,331
+prod_n_ctry_africa	44
+lead_n_cy	999
+lead_n_ctry	80
+lead_n_papers	6,834
+lead_n_local	3,359
+lead_pct_local	49.2
+lead_n_cy_africa	564
+lead_n_ctry_africa	43
+lead_income_levels	L,LM,UM
+lls_1984-1994	16.7
+lls_1995-2004	24.1
+lls_2005-2014	34.3
+lls_2015-2024	53.4
+dist_n_missing_centroid	0
+dist_sd_year	8.21
+dist_n_cy	999
+dist_n_ctry	80
+hotspots	
+coldspots	
+lisa_n_ctry	54
+ll_top5_1984-1994	Thailand, Mexico, Nepal, Sudan, Vietnam
+ll_top5_1995-2004	South Africa, Türkiye, Kenya, Bangladesh, Nigeria
+ll_top5_2005-2014	Bangladesh, Nigeria, Ethiopia, Ghana, South Africa
+ll_top5_2015-2024	Ethiopia, Bangladesh, Nigeria, Indonesia, Ghana
+r_fa_ca	0.980
+n_ctry_fa_ca	50
+topic_n_docs	10,620
+topic_chisq_inc_p	0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000323
+topic_cramer_inc	0.256
+topic_chisq_loc_p	0.00000000000000000000000000000000000000000000000000000194
+topic_cramer_loc	0.199

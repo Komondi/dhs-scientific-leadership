@@ -1,0 +1,9 @@
+role,period,n_countries,n_new
+data,1984-1994,54,54
+data,1995-2004,71,19
+data,2005-2014,79,14
+data,2015-2024,85,NA
+first_author,1984-1994,12,12
+first_author,1995-2004,44,34
+first_author,2005-2014,80,43
+first_author,2015-2024,120,37

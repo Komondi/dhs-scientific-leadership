@@ -1,0 +1,102 @@
+group,topic,n,share,by
+HIC first author,"Fertility, family planning and empowerment",508,11.454340473506202,First-author income group
+HIC first author,"Child nutrition, feeding and growth",637,14.363021420518603,First-author income group
+HIC first author,Spatial and multilevel analyses of anaemia and immunisation,130,2.931228861330327,First-author income group
+HIC first author,HIV and sexual health,456,10.28184892897407,First-author income group
+HIC first author,"Inequalities, urban and rural differences and trends",1286,28.99661781285231,First-author income group
+HIC first author,Intimate partner violence and chronic disease risk,521,11.747463359639234,First-author income group
+HIC first author,Child and neonatal mortality,318,7.170236753100339,First-author income group
+HIC first author,Maternal health care use,579,13.055242390078918,First-author income group
+LMIC first author,"Fertility, family planning and empowerment",839,15.990089574995235,First-author income group
+LMIC first author,"Child nutrition, feeding and growth",914,17.419477796836286,First-author income group
+LMIC first author,Spatial and multilevel analyses of anaemia and immunisation,474,9.033733562035449,First-author income group
+LMIC first author,HIV and sexual health,383,7.299409186201639,First-author income group
+LMIC first author,"Inequalities, urban and rural differences and trends",606,11.5494568324757,First-author income group
+LMIC first author,Intimate partner violence and chronic disease risk,624,11.892510005717552,First-author income group
+LMIC first author,Child and neonatal mortality,521,9.929483514389174,First-author income group
+LMIC first author,Maternal health care use,886,16.88583952734896,First-author income group
+Local first author,"Fertility, family planning and empowerment",552,16.43346233998214,Leadership (single-country studies)
+Local first author,"Child nutrition, feeding and growth",591,17.594522179220007,Leadership (single-country studies)
+Local first author,Spatial and multilevel analyses of anaemia and immunisation,330,9.824352485858887,Leadership (single-country studies)
+Local first author,HIV and sexual health,214,6.370943733253944,Leadership (single-country studies)
+Local first author,"Inequalities, urban and rural differences and trends",362,10.777016969336112,Leadership (single-country studies)
+Local first author,Intimate partner violence and chronic disease risk,376,11.193807680857399,Leadership (single-country studies)
+Local first author,Child and neonatal mortality,330,9.824352485858887,Leadership (single-country studies)
+Local first author,Maternal health care use,604,17.98154212563263,Leadership (single-country studies)
+Non-local first author,"Fertility, family planning and empowerment",449,12.920863309352518,Leadership (single-country studies)
+Non-local first author,"Child nutrition, feeding and growth",522,15.02158273381295,Leadership (single-country studies)
+Non-local first author,Spatial and multilevel analyses of anaemia and immunisation,130,3.741007194244604,Leadership (single-country studies)
+Non-local first author,HIV and sexual health,356,10.244604316546763,Leadership (single-country studies)
+Non-local first author,"Inequalities, urban and rural differences and trends",696,20.028776978417266,Leadership (single-country studies)
+Non-local first author,Intimate partner violence and chronic disease risk,504,14.503597122302159,Leadership (single-country studies)
+Non-local first author,Child and neonatal mortality,260,7.482014388489208,Leadership (single-country studies)
+Non-local first author,Maternal health care use,558,16.057553956834532,Leadership (single-country studies)
+Africa,"Fertility, family planning and empowerment",618,14.322132097334878,Continent of data country
+Africa,"Child nutrition, feeding and growth",665,15.41135573580533,Continent of data country
+Africa,Spatial and multilevel analyses of anaemia and immunisation,378,8.760139049826188,Continent of data country
+Africa,HIV and sexual health,452,10.475086906141367,Continent of data country
+Africa,"Inequalities, urban and rural differences and trends",669,15.504055619930474,Continent of data country
+Africa,Intimate partner violence and chronic disease risk,446,10.33603707995365,Continent of data country
+Africa,Child and neonatal mortality,356,8.250289687137892,Continent of data country
+Africa,Maternal health care use,731,16.94090382387022,Continent of data country
+Americas,"Fertility, family planning and empowerment",32,9.27536231884058,Continent of data country
+Americas,"Child nutrition, feeding and growth",70,20.28985507246377,Continent of data country
+Americas,Spatial and multilevel analyses of anaemia and immunisation,9,2.608695652173913,Continent of data country
+Americas,HIV and sexual health,21,6.086956521739131,Continent of data country
+Americas,"Inequalities, urban and rural differences and trends",84,24.347826086956523,Continent of data country
+Americas,Intimate partner violence and chronic disease risk,79,22.89855072463768,Continent of data country
+Americas,Child and neonatal mortality,14,4.057971014492754,Continent of data country
+Americas,Maternal health care use,36,10.434782608695652,Continent of data country
+Asia,"Fertility, family planning and empowerment",341,16.05461393596987,Continent of data country
+Asia,"Child nutrition, feeding and growth",376,17.702448210922785,Continent of data country
+Asia,Spatial and multilevel analyses of anaemia and immunisation,69,3.248587570621469,Continent of data country
+Asia,HIV and sexual health,93,4.378531073446328,Continent of data country
+Asia,"Inequalities, urban and rural differences and trends",299,14.077212806026365,Continent of data country
+Asia,Intimate partner violence and chronic disease risk,344,16.195856873822976,Continent of data country
+Asia,Child and neonatal mortality,218,10.263653483992467,Continent of data country
+Asia,Maternal health care use,384,18.07909604519774,Continent of data country
+Europe,"Fertility, family planning and empowerment",3,18.75,Continent of data country
+Europe,"Child nutrition, feeding and growth",1,6.25,Continent of data country
+Europe,Spatial and multilevel analyses of anaemia and immunisation,2,12.5,Continent of data country
+Europe,"Inequalities, urban and rural differences and trends",5,31.25,Continent of data country
+Europe,Intimate partner violence and chronic disease risk,3,18.75,Continent of data country
+Europe,Child and neonatal mortality,1,6.25,Continent of data country
+Europe,Maternal health care use,1,6.25,Continent of data country
+Oceania,"Fertility, family planning and empowerment",7,20.58823529411765,Continent of data country
+Oceania,"Child nutrition, feeding and growth",1,2.9411764705882355,Continent of data country
+Oceania,Spatial and multilevel analyses of anaemia and immunisation,2,5.882352941176471,Continent of data country
+Oceania,HIV and sexual health,4,11.764705882352942,Continent of data country
+Oceania,"Inequalities, urban and rural differences and trends",1,2.9411764705882355,Continent of data country
+Oceania,Intimate partner violence and chronic disease risk,8,23.529411764705884,Continent of data country
+Oceania,Child and neonatal mortality,1,2.9411764705882355,Continent of data country
+Oceania,Maternal health care use,10,29.41176470588235,Continent of data country
+1984-1994,"Fertility, family planning and empowerment",92,38.65546218487395,Period
+1984-1994,"Child nutrition, feeding and growth",11,4.621848739495798,Period
+1984-1994,HIV and sexual health,30,12.605042016806722,Period
+1984-1994,"Inequalities, urban and rural differences and trends",76,31.932773109243698,Period
+1984-1994,Child and neonatal mortality,24,10.084033613445378,Period
+1984-1994,Maternal health care use,5,2.100840336134454,Period
+1995-2004,"Fertility, family planning and empowerment",170,29.10958904109589,Period
+1995-2004,"Child nutrition, feeding and growth",43,7.363013698630137,Period
+1995-2004,Spatial and multilevel analyses of anaemia and immunisation,4,0.684931506849315,Period
+1995-2004,HIV and sexual health,66,11.301369863013699,Period
+1995-2004,"Inequalities, urban and rural differences and trends",170,29.10958904109589,Period
+1995-2004,Intimate partner violence and chronic disease risk,10,1.7123287671232876,Period
+1995-2004,Child and neonatal mortality,100,17.123287671232877,Period
+1995-2004,Maternal health care use,21,3.595890410958904,Period
+2005-2014,"Fertility, family planning and empowerment",234,13.007226236798221,Period
+2005-2014,"Child nutrition, feeding and growth",228,12.673707615341856,Period
+2005-2014,Spatial and multilevel analyses of anaemia and immunisation,29,1.6120066703724292,Period
+2005-2014,HIV and sexual health,243,13.507504168982768,Period
+2005-2014,"Inequalities, urban and rural differences and trends",484,26.90383546414675,Period
+2005-2014,Intimate partner violence and chronic disease risk,175,9.727626459143968,Period
+2005-2014,Child and neonatal mortality,200,11.117287381878821,Period
+2005-2014,Maternal health care use,206,11.450806003335186,Period
+2015-2024,"Fertility, family planning and empowerment",1070,13.376672084010501,Period
+2015-2024,"Child nutrition, feeding and growth",1351,16.889611201400175,Period
+2015-2024,Spatial and multilevel analyses of anaemia and immunisation,583,7.288411051381423,Period
+2015-2024,HIV and sexual health,607,7.588448556069508,Period
+2015-2024,"Inequalities, urban and rural differences and trends",1399,17.489686210776348,Period
+2015-2024,Intimate partner violence and chronic disease risk,1015,12.68908613576697,Period
+2015-2024,Child and neonatal mortality,667,8.338542317789724,Period
+2015-2024,Maternal health care use,1307,16.33954244280535,Period
